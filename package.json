@@ -1,0 +1,15 @@
+{
+  "name": "fsd-workshop-cse22-628",
+  "version": "1.0.0",
+  "description": "Full-Stack Development workshop starter with zero-dependency Node.js HTTP server, logger, validator, and automated tests.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "author": "Khushi Gill",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
